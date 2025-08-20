@@ -42,3 +42,20 @@ chore: 빌드 업무, 패키지 매니저 설정 등
 ## 2. API 키 발급!
 ### env 파일에 REACT_APP_TMDB_API_KEY=your_api_key 추가
 <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/225bdd68-b0dd-4d4d-a07f-96ddba059025" />
+
+# 5. 이미지 로딩 실패
+## 원인: 이미지 경로가 null이거나 잘못된 URL
+### 해결방법:
+javascriptconst getImageUrl = (path, size = 'w342') => {
+  if (!path) return '/default-poster.jpg';
+  return `https://image.tmdb.org/t/p/${size}${path}`;
+};
+
+## // 이미지 로드 에러 처리
+<img 
+  src={getImageUrl(movie.poster_path)}
+  alt={movie.title}
+  onError={(e) => {
+    e.target.src = '/default-poster.jpg';
+  }}
+/>
