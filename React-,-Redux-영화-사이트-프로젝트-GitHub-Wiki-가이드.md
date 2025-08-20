@@ -11,6 +11,7 @@ React와 Redux를 활용한 영화 정보 웹사이트입니다.
 - **Frontend**: React 19, Redux
 - **Styling**: TailWind CSS
 - **API**: TMDB API
+- **Markup**: HTML5
 - **Build Tool**: Vite / Create React App
 - **SERVER** : Firebase auth , Netrify 
 
