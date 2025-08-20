@@ -1,5 +1,5 @@
 필수 Wiki 페이지 목록
-# 1. Home (메인 페이지)
+# 1. 간략 프로젝트 소개
 ##  Movie Explorer Project
 ### 프로젝트 개요
 React와 Redux를 활용한 영화 정보 웹사이트입니다.
