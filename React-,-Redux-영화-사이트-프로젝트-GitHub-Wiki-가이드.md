@@ -1,4 +1,3 @@
-필수 Wiki 페이지 목록
 # 1. 프로젝트 소개
 ##  Movie Explorer Project
 ### 프로젝트 개요
