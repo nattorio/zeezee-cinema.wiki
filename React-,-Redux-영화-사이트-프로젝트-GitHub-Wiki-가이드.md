@@ -8,17 +8,11 @@ React와 Redux를 활용한 영화 정보 웹사이트입니다.
 - 영화 상세 정보 확인
 - 찜하기/관심 목록 관리
 - 반응형 디자인
-### 기술 스택
+# 2. 기술 스택
 - **Frontend**: React 19, Redux
 - **Styling**: TailWind CSS
 - **API**: TMDB API
 - **Build Tool**: Vite / Create React App
-# 2. API 키 설정
-## 1. API 키 설정
-### [TMDB](https://www.themoviedb.org/) 회원가입
-## 2. API 키 발급!
-### env 파일에 REACT_APP_TMDB_API_KEY=your_api_key 추가
-<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/225bdd68-b0dd-4d4d-a07f-96ddba059025" />
 
 # 3. 네이밍 컨벤션
 
@@ -41,3 +35,10 @@ style: 코드 formatting, 세미콜론 누락 등
 refactor: 코드 리팩토링
 test: 테스트 코드 추가
 chore: 빌드 업무, 패키지 매니저 설정 등
+```
+# 4. API 키 설정
+## 1. API 키 설정
+### [TMDB](https://www.themoviedb.org/) 회원가입
+## 2. API 키 발급!
+### env 파일에 REACT_APP_TMDB_API_KEY=your_api_key 추가
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/225bdd68-b0dd-4d4d-a07f-96ddba059025" />
