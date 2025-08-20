@@ -41,7 +41,8 @@ chore: 빌드 업무, 패키지 매니저 설정 등
 📁 Project Structure
 ```
 src
-├── components/          # 재사용 가능한 컴포넌트
+├── .env                # 환경설정 정보 깃 저장x
+├── components/         # 재사용 가능한 컴포넌트
 │   ├── common/         
 │   │   ├── Button/     # 공통 버튼 컴포넌트
 │   │   ├── Loading/    # 로딩 스피너
