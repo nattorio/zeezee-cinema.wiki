@@ -43,14 +43,12 @@ src
 ├── .env                # 환경설정 정보 깃 저장x
 ├── components/         # 재사용 가능한 컴포넌트
 │   ├── common/         
-│   │   ├── Button/     # 공통 버튼 컴포넌트
 │   │   ├── Loading/    # 로딩 스피너
 │   │   ├── Modal/      # 모달 컴포넌트
 │   │   └── Header/     # 헤더 컴포넌트
 │   ├── MovieCard/      # 영화 카드 컴포넌트
 │   ├── MovieList/      # 영화 목록 컴포넌트
 │   ├── SearchBar/      # 검색바 컴포넌트
-│   └── FavoriteButton/ # 찜하기 버튼
 ├── pages/              # 페이지 컴포넌트
 │   ├── HomePage/       # 메인 페이지 (인기 영화)
 │   └── MovieDetailPage/ # 영화 상세 페이지
@@ -64,14 +62,14 @@ src
 │   ├── api.js         # API 기본 설정 (axios)
 │   └── movieService.js # 영화 API 호출 함수들
 ├── hooks/              # 커스텀 훅
-│   ├── useDebounce.js # 검색 디바운싱 훅
-│   └── useLocalStorage.js # 로컬스토리지 관리 훅
+│   └── useDebounce.js # 검색 디바운싱 훅
 ├── utils/              # 유틸리티 함수
 │   ├── constants.js   # 상수 정의
 │   ├── formatters.js  # 데이터 포맷팅 함수
 │   └── validators.js  # 유효성 검사 함수
 ├── styles/             # 글로벌 스타일
-│   └── globals.css    # 전역 스타일
+│   ├── globals.css           # @tailwind 지시문 + 커스텀 CSS
+│   └── components.css        # @apply로 컴포넌트 스타일 (선택사항)
 └── assets/            # 정적 파일
     └── images/        # 이미지 파일들
 ```
