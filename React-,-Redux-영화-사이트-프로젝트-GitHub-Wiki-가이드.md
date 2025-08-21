@@ -14,7 +14,11 @@ React와 Redux를 활용한 영화 정보 웹사이트입니다.
 - **Markup**: HTML5
 - **Build Tool**: Vite / Create React App
 - **SERVER** : Firebase auth , Netrify 
-
+- **Design Patterns** 
+  - Container-Presenter Pattern (pages/components 분리)
+  - Atomic Design Pattern (재사용 컴포넌트 구조)
+  - Custom Hook Pattern (로직 재사용)
+  - Flux Pattern (Redux 상태 관리)
 # 3. 네이밍 컨벤션
 
 - 컴포넌트: PascalCase (ex: MovieCard)
