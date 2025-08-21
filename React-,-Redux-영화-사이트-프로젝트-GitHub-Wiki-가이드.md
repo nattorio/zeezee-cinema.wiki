@@ -19,7 +19,6 @@ React와 Redux를 활용한 영화 정보 웹사이트입니다.
 
 - 컴포넌트: PascalCase (ex: MovieCard)
 - 파일명: PascalCase (ex: MovieCard.js)
-- CSS 클래스: camelCase (ex: movieCard)
 - 상수: UPPER_CASE (ex: API_BASE_URL)
 
 ### **Development Guidelines (개발 가이드라인)**
